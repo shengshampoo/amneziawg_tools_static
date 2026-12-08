@@ -14,7 +14,7 @@ cd amneziawg-tools/src
 LDFLAGS="-static --static -no-pie -s" make WITH_WGQUICK=yes
 make install
 
-# 
+# wireguard-tools
 cd $WORKSPACE
 git clone https://git.zx2c4.com/wireguard-tools
 cd wireguard-tools/src
