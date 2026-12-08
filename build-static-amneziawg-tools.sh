@@ -14,6 +14,14 @@ cd amneziawg-tools/src
 LDFLAGS="-static --static -no-pie -s" make WITH_WGQUICK=yes
 make install
 
+# 
+cd $WORKSPACE
+git clone https://git.zx2c4.com/wireguard-tools
+cd wireguard-tools/src
+LDFLAGS="-static --static -no-pie -s" make
+make install
+
 cd /usr/bin
 tar vcJf ./awg.tar.xz awg awg-quick
-mv ./awg.tar.xz /work/artifact/
+tar vcJf ./wg.tar.xz wg wg-quick
+mv ./wg.tar.xz ./awg.tar.xz /work/artifact/
